@@ -1,0 +1,2 @@
+Choose waxing by the area you want treated and the way you want the appointment handled, not by a broad beauty label. A search for “naked skin aesthetics” may bring up different kinds of services; Naked Skin Waxing in Sacramento lists brow, Brazilian, body, and underarm waxing, plus skin brightening and vajacials. Start with the actual service menu, then check what each appointment covers before you book.
+[https://doc.clickup.com/90161664720/d/h/2kz0vmpg-956/addba754b84d16f](https://doc.clickup.com/90161664720/d/h/2kz0vmpg-956/addba754b84d16f)
